@@ -1,0 +1,6 @@
+{
+  "name": "DocCode Studio",
+  "description": "Ferramenta para desenvolvedores que consulta documentações oficiais em tempo real com Grounding do Google Search e gera código didático com referências numeradas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
